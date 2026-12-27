@@ -2,7 +2,7 @@
 ;(()=>{
 const $=id=>document.getElementById(id),form=$('gate'),field=$('password'),show=$('show'),msg=$('status'),enter=$('enter'),label=enter.querySelector('span')
 const enc=new TextEncoder(),decoder=new TextDecoder(),timeout=1800000,root=new URL('./',location.href)
-const view='11d462c4ab8f76b4'
+const view='19953f43f08f0035'
 let active=false,locking=false,last=0,timer
 function lock(){
  if(locking)return
